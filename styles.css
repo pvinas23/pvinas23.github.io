@@ -1,0 +1,90 @@
+body {
+    background-color: black;
+    color: #39FF14;
+    font-family: 'Courier New';
+    text-shadow: 0 0 8px #39FF14;
+}
+
+header {
+    border-bottom: 2px solid #39FF14
+}
+
+.screen {
+    display: flex;
+}
+
+.sidebar {
+    border-right: 2px solid #39FF14;
+    order: 1;
+    flex-basis: 18%;
+    font-size: 25px;
+    padding-left: 0px;
+    padding-right: 10px;
+}
+
+.main_info {
+    order: 2;
+    flex-basis: 75%;
+    font-size: 25px;
+    padding-left: 20px;
+    padding-right: 5px;
+}
+
+.error {
+    text-align: center;
+    margin-top: 60px;
+}
+
+ul {
+    list-style-type: '>';
+}
+
+li {
+    margin-bottom: 18px;
+}
+
+a {
+    color: #39FF14;
+    text-decoration: none;
+}
+
+.menu-btn {
+    display: none;
+    background-color: black;
+    color: #39FF14;
+    border: 2px solid #39FF14;
+    font-family: 'Courier New';
+    font-size: 20px;
+    text-shadow: 0 0 8px #39FF14;
+}
+
+.menu-btn:hover {
+    background-color: #39FF14;
+    color: black;
+}
+
+/*For mobilephones*/
+@media (max-width: 768px) {
+    .screen {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        display:none;
+        border-bottom: 2px solid #39FF14;
+        padding-bottom: 16px;
+        padding top:15x;
+    }
+
+    .sidebar.active {
+        display:block;
+    }
+
+    .main_info {
+        padding-top: 20px;
+    }
+
+    .menu-btn {
+        display: inline-block;
+    }
+}

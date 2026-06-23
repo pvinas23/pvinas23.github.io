@@ -1,0 +1,13 @@
+10 HTML tags used:
+<header>, <h1>, <button>, <div>, <nav>, <ul>, <a>, <b>, <p>, <li>
+
+5 CSS properties used:
+background-color, color, font-family, display, margin-top
+
+JavaScript:
+I created an automatic typewriter effect and a button to toggle the menu
+
+Bootstrap:
+Used the class m-0 to remove the default margin from my header title
+
+
